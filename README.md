@@ -8,6 +8,9 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-Nanthawat83-181717?style=for-the-badge&logo=github)](https://github.com/Nanthawat83)
 [![Email](https://img.shields.io/badge/Email-Nanthawat.chu%40ku.th-00E5FF?style=for-the-badge&logo=gmail&logoColor=black)](mailto:Nanthawat.chu@ku.th)
+[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/NunGODBasketball)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/nutto_cholao/)
+[![TikTok](https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@nanthawat1003)
 [![Views](https://komarev.com/ghpvc/?username=Nanthawat83&style=for-the-badge&color=8A2BE2&label=PROFILE+VIEWS)](https://github.com/Nanthawat83)
 [![Status](https://img.shields.io/badge/STATUS-LEARNING-00DFA2?style=for-the-badge&logo=visualstudiocode&logoColor=white)](https://github.com/Nanthawat83)
 
@@ -136,8 +139,6 @@
 </div>
 
 <br/>
-
-## 🗺️ Career Roadmap
 
 ## 🗺️ Career Roadmap
 
